@@ -1,0 +1,37 @@
+# Laravel & PHP specific
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/.idea/
+/.phpunit.result.cache
+/.vscode
+
+# Environment file
+.env
+.env.*
+
+# IDE & Editor directories
+.idea/
+/.vscode/
+/.DS_Store
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Database
+*.sqlite
+
+# Laravel specific cache & logs
+/storage/*.log
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/cache/*
+
+# Jetstream & Breeze specific folders
+/public/vendor/
+

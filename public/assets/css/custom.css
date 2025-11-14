@@ -1,0 +1,15 @@
+.totals .card {
+    margin-bottom: 20px;
+}
+
+/* Optional: mempercantik teks di card */
+.totals .card-body {
+    text-align: center;   /* teks rata tengah */
+    font-weight: bold;
+}
+
+/* Optional: badge kecil di card agar rapi */
+.totals .card h4 span {
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
